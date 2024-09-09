@@ -8,4 +8,4 @@ Plus, AI helps cut costs by identifying underused resources and suggesting optim
 
 As more businesses use multiple cloud platforms, AI ensures your infrastructure stays consistent and reliable, no matter which provider you're using.
 
-In short, AI-driven scalability is making cloud management easier, more efficient, and cost-effective. If you're curious to learn more, check out the full article here: https://www.sygitech.com/cloud/ai-driven-scalability-cloud-infrastructure.html
+In short, AI-driven scalability is making cloud management easier, more efficient, and cost-effective. If you're curious to learn more, check out the full article here: [AI-Driven Scalability: Optimizing Cloud Infrastructure for Growth](https://www.sygitech.com/cloud/ai-driven-scalability-cloud-infrastructure.html) 
