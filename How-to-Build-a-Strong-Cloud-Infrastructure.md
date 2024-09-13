@@ -7,7 +7,9 @@ Start by clarifying what you need from your cloud setup. Are you moving specific
 
 ## Design for Scalability:
 Virtual Private Cloud (VPC): Keeps your network secure and under your control.
+
 Load Balancers: Distribute traffic evenly to avoid overloading any single server.
+
 Auto-scaling: Adjusts resources automatically based on demand, so you’re always ready for peaks without overspending.
 
 ## Secure Your Data: 
