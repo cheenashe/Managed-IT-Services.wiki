@@ -1,6 +1,6 @@
 Scaling your database as your business grows can be tricky, but a solid design makes all the difference. Here are some straightforward tips to help you:
 
-## Lay a Strong Foundation: 
+## Establish a Solid Foundation: 
 Organize your data with normalization to cut down on redundancy. Use data modeling to see how everything interacts, setting yourself up for success.
 
 ## Pick the Right Database: 
