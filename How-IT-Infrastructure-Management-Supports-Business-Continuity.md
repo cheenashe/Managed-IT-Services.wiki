@@ -18,4 +18,4 @@ Strong security measures protect your systems from cyber threats, ensuring unint
 As your business grows, so do your IT needs. Partnering with [cloud IT consulting](https://www.sygitech.com/cloud-management.html) services ensures your infrastructure scales seamlessly, allowing you to add resources quickly without disrupting operations.
 Conclusion
 
-Effective IT Infrastructure Management is key to ensuring your business continues to run smoothly, no matter what challenges arise. To dive deeper, check out the full blog: [https://sygitech.medium.com/the-role-of-it-infrastructure-management-in-business-continuity-40f10625a4c1](The Role of IT Infrastructure Management in Business Continuity)
+Effective IT Infrastructure Management is key to ensuring your business continues to run smoothly, no matter what challenges arise. To dive deeper, check out the full blog: [The Role of IT Infrastructure Management in Business Continuity](https://sygitech.medium.com/the-role-of-it-infrastructure-management-in-business-continuity-40f10625a4c1)
