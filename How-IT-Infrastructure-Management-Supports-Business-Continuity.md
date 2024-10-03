@@ -1,4 +1,4 @@
-A reliable IT infrastructure is crucial for keeping businesses running smoothly. When unexpected issues arise, [https://www.sygitech.com/it-infrastructure-management.html](IT Infrastructure Management) steps in to quickly resolve them, minimizing downtime and keeping operations on track.
+A reliable IT infrastructure is crucial for keeping businesses running smoothly. When unexpected issues arise, [IT Infrastructure Management](https://www.sygitech.com/it-infrastructure-management.html) steps in to quickly resolve them, minimizing downtime and keeping operations on track.
 
 ## How IT Infrastructure Management Supports Business Continuity
 
